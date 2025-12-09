@@ -5,7 +5,28 @@
 __pycache__
 /llm/db
 database.db
-database.db
 database.db.wal
 MemStorage.txt
 /remail/database/attachments
+
+# Pixi
+.pixi/
+
+# Testing
+.pytest_cache/
+test-results.xml
+*.pyc
+.coverage
+coverage.json
+htmlcov/
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# ENV
+.venv
+.env
+**/.DS_Store
